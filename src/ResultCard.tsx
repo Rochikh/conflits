@@ -16,7 +16,7 @@ const SECTIONS: { key: keyof ConflictResult; label: string }[] = [
 
 function resultToText(result: ConflictResult): string {
   return SECTIONS.map(
-    ({ key, label }) => `${label}\n${'—'.repeat(label.length)}\n${result[key]}`
+    ({ key, label }) => `${label}\n${'-'.repeat(label.length)}\n${result[key]}`
   ).join('\n\n')
 }
 

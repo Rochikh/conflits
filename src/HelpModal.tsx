@@ -55,15 +55,15 @@ export default function HelpModal({ onClose, onLoadExample }: Props) {
           <h3>Les niveaux de déstabilisation</h3>
           <ul className="modal-levels">
             <li>
-              <strong>Questionnement doux</strong> — Soulève un doute sans brusquer.
+              <strong>Questionnement doux</strong> : Soulève un doute sans brusquer.
               Idéal pour amorcer une réflexion en début de séance.
             </li>
             <li>
-              <strong>Dissonance forte</strong> — Confronte directement la croyance avec
+              <strong>Dissonance forte</strong> : Confronte directement la croyance avec
               un contre-exemple frappant. Le niveau recommandé.
             </li>
             <li>
-              <strong>Rupture radicale</strong> — Provoque un choc cognitif. À utiliser
+              <strong>Rupture radicale</strong> : Provoque un choc cognitif. À utiliser
               avec un public averti et un débriefage solide.
             </li>
           </ul>
