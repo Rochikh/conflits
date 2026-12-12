@@ -58,7 +58,7 @@ export default function App() {
   return (
     <div className="app">
       <header className="header">
-        <h1>Générateur de conflits cognitifs</h1>
+        <h1>Générateur de <em>conflits cognitifs</em></h1>
         <p className="subtitle">
           Crée des situations déclenchantes pour provoquer une dissonance cognitive chez tes apprenant·es.
         </p>
